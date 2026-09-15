@@ -2,6 +2,7 @@
 
 * [Quick Start Guide](Quick-Start-Guide)
 * [Windows Packaging](Windows-Executable-Packaging)
+* [Microsoft Store (MSIX)](Microsoft-Store-MSIX-Publishing)
 * [Android & Google Play](Android-Google-Play-Publishing)
 * [Ubuntu Linux Packaging](Ubuntu-Linux-Debian-Packaging)
 * [Enterprise Security](Enterprise-Security-Hardening)
