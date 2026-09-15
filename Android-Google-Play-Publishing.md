@@ -1,4 +1,4 @@
-# ðŸ“± Android & Google Play Publishing Guide
+# Android & Google Play Publishing Guide
 
 WebToApp Studio Pro generates a complete, production-ready **Android 14 (API 34)** Gradle project in Kotlin DSL that can be imported directly into **Android Studio** or compiled into `.aab` / `.apk` packages.
 

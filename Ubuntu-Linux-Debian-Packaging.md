@@ -1,6 +1,6 @@
-# ðŸ§ Ubuntu Linux & Debian Packaging Guide
+# Ubuntu Linux & Debian Packaging Guide
 
-WebToApp Studio Pro includes a pure C# Debian packaging compiler that builds compliant `.deb` installers directly on Windows with **zero external dependencies** â€” no WSL, Docker, or Linux VMs required.
+WebToApp Studio Pro includes a pure C# Debian packaging compiler that builds compliant `.deb` installers directly on Windows with **zero external dependencies** — no WSL, Docker, or Linux VMs required.
 
 ---
 

@@ -1,4 +1,4 @@
-# â“ Troubleshooting & FAQ
+# Troubleshooting & FAQ
 
 Frequently asked questions and troubleshooting steps for common development and packaging scenarios.
 

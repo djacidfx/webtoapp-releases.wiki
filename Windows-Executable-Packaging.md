@@ -1,4 +1,4 @@
-# ðŸªŸ Windows Executable Packaging Guide
+# Windows Executable Packaging Guide
 
 WebToApp Studio Pro compiles websites and static web assets into high-performance, lightweight Windows desktop applications powered by **Microsoft Edge WebView2**.
 

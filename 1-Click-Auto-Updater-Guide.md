@@ -1,4 +1,4 @@
-# ðŸ”„ 1-Click In-App Auto-Updater Guide
+# 1-Click In-App Auto-Updater Guide
 
 Deploy instant updates to your distributed desktop applications using a lightweight JSON manifest hosted on GitHub Releases, Cloudflare R2, AWS S3, or any static web host.
 

@@ -1,4 +1,4 @@
-# âš¡ Quick Start Guide (30 Seconds)
+# Quick Start Guide (30 Seconds)
 
 Get up and running with **WebToApp Studio Pro** and compile your first application in under a minute.
 
