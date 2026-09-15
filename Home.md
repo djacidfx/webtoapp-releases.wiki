@@ -18,6 +18,7 @@ Transform your **Live Websites**, **Single Page Applications (React, Vue, Svelte
 | [Enterprise Security & Encryption](Enterprise-Security-Hardening) | AES-256 Web Asset Encryption, anti-remote debugging, domain whitelisting, password isolation |
 | [1-Click Auto-Updater Guide](1-Click-Auto-Updater-Guide) | Setting up remote `version.json`, SHA-256 integrity validation, seamless background updates |
 | [Troubleshooting & FAQ](Troubleshooting-and-FAQ) | Common build questions, WebView2 runtime distribution, Android signing troubleshooting |
+| [Legal Disclaimer & Acceptable Use](Legal-Disclaimer-and-Acceptable-Use) | Prohibited activities, acceptable conduct, zero-liability warranty disclaimer, and indemnification |
 
 ---
 

@@ -8,6 +8,7 @@
 * [Enterprise Security](Enterprise-Security-Hardening)
 * [1-Click Auto-Updater](1-Click-Auto-Updater-Guide)
 * [Troubleshooting & FAQ](Troubleshooting-and-FAQ)
+* [Legal Disclaimer & Policy](Legal-Disclaimer-and-Acceptable-Use)
 
 ---
 
