@@ -8,7 +8,7 @@ WebToApp Studio Pro generates a complete, production-ready **Android 14 (API 34)
 WebToApp Studio Pro automatically configures industry-standard SDK ranges to maximize device reach while meeting Google Play requirements:
 * **Minimum SDK (`minSdk = 24`)**: Supports **Android 7.0 (Nougat)** through **Android 14 (Upside Down Cake)** and Android 15. This provides immediate compatibility with **over 96.3% of all active Android smartphones, tablets, and kiosks worldwide**.
 * **Target SDK (`targetSdk = 34`)**: Meets Google Play Console's mandatory requirement that all new apps and updates target API 34+, ensuring zero submission warnings or rejections.
-* **Modern Toolchain**: Java 17 source/target compatibility, Android Gradle Plugin 8.3+, and ProGuard/R8 bytecode obfuscation.
+* **Modern Toolchain**: Java 17 & Java 21 compatibility, Gradle 8.7 wrapper, Android Gradle Plugin 8.4.2+, AndroidX Jetifier enabled (`gradle.properties`), and ProGuard/R8 bytecode obfuscation.
 
 ---
 
