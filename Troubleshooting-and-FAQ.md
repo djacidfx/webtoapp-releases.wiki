@@ -59,6 +59,10 @@
 * **Cause**: Package Name contains spaces or special characters, or publisher CN does not match certificate CN.
 * **Resolution**: Use an alphanumeric string for Package Name (e.g., `MyCompanyName.MyApplication`). Ensure the Publisher string matches your Microsoft Partner Center Publisher ID.
 
+### 6. File Downloads in Packaged Online Apps
+* **Behavior**: When users download files (`.zip`, `.exe`, `.deb`, etc.) inside a packaged online application, WebView2 delegates the byte stream to its native download manager.
+* **Resolution in v1.5.8+**: Built-in download detection and lifecycle tracking prevent false offline network screens during download delegations. In the event of genuine offline disconnection, the "Try Again" recovery action automatically restores the user's active page rather than resetting to the root application URL.
+
 ---
 
 ## 💬 Community & Bug Reporting
