@@ -35,7 +35,8 @@ The included `publish_release.ps1` script handles the entire build-to-deployment
 ```powershell
 .\publish_release.ps1 -Version "1.1.4" -Notes @("Feature 1", "Feature 2")
 ```
-* Automatically compiles in Release mode.
-* Computes package SHA-256.
-* Stamps `version.json` and commits to `webtoapp-releases`.
-* Creates GitHub Release tag and uploads distribution zip via GitHub REST API.
+* Automatically compiles in Release mode and packages standalone + lightweight editions.
+* Computes package SHA-256 cryptographic checksums.
+* Creates GitHub Release tag and uploads all platform distribution packages via HTTP/1.1.
+* **Pre-Publication Verification Gateway**: Verifies that 100% of release files are in `state: uploaded` before modifying any public manifests.
+* **Publishes Manifest (`version.json`)**: ONLY commits `version.json` and syncs public documentation after all binaries are verified live, preventing users from receiving premature update notifications before files are downloadable.

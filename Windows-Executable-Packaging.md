@@ -31,3 +31,4 @@ https://app.local/assets/game.wasm
 * **Single Instance Mutex**: Guarantees only one instance of your application runs at a time.
 * **System Tray Minimization**: Minimize the application to the Windows notification tray with a custom tray icon and context menu.
 * **Native Inno Setup Generator**: Automatically generates `setup_script.iss` to compile professional Windows setup installers with Inno Setup Compiler.
+* **Windows Authenticode Code Signing**: Direct integration with `signtool.exe` to sign exported binaries with local PFX files or EV hardware tokens via SHA-1 thumbprints, with RFC 3161 timestamping and in-place retry capabilities.
