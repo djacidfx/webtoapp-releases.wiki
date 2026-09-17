@@ -81,3 +81,36 @@ An inline execution script placed in the document `<head>` evaluates stored pref
 })();
 ```
 This guarantees an instantaneous, flicker-free launch on every session.
+
+---
+
+## 🛠️ Unified Tools Dropdown & Creative Suite Hub (v1.5.7)
+
+Starting in **v1.5.7**, the top navigation header consolidates all creative studios and generators under a single unified **Tools ▾** dropdown:
+
+```
+[ 🛠️ Tools ▾ ]
+┌────────────────────────────────────────────────────────┐
+│ CREATIVE UTILITIES & STUDIOS                           │
+├────────────────────────────────────────────────────────┤
+│ 🎨  Icon Studio                                        │
+│     Multi-platform icon rasterizer & generator         │
+├────────────────────────────────────────────────────────┤
+│ 🌅  Splash Studio                                      │
+│     Retina 960×640 startup splash builder & previewer  │
+├────────────────────────────────────────────────────────┤
+│ 📱  PWA Studio                                         │
+│     Progressive Web App & service worker workbench     │
+├────────────────────────────────────────────────────────┤
+│ COMING SOON                                            │
+├────────────────────────────────────────────────────────┤
+│ 🔌  WordPress Companion Studio               [ v1.6 ]  │
+│     Bridge plugin builder for native site integration  │
+└────────────────────────────────────────────────────────┘
+```
+
+### Benefits & Workflow Advantages
+1. **Compact Navigation**: Frees up horizontal screen real-estate on laptops and scaled displays (125%–150% DPI).
+2. **Elevated Discoverability**: Gives **Splash Studio** and **PWA Studio** prominent, 1-click access from anywhere in the application.
+3. **Roadmap Architecture**: Prepares the workspace for the upcoming **WordPress Companion Studio (Milestone 5.2 / v1.6.0)**.
+
