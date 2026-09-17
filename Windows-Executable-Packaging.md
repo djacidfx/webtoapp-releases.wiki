@@ -1,34 +1,61 @@
 # Windows Executable Packaging Guide
 
-WebToApp Studio Pro compiles websites and static web assets into high-performance, lightweight Windows desktop applications powered by **Microsoft Edge WebView2**.
+> Compile websites and local HTML5 folders into high-performance, native Windows executables powered by Microsoft Edge WebView2.
 
 ---
 
-## Key Advantages over Electron
-* **Ultra-Small Footprint**: Electron applications require 150MB+ just for the base framework. WebToApp Studio executables are only **~14 MB**.
-* **Minimal RAM Consumption**: Uses the system evergreen WebView2 runtime, consuming ~50 MB RAM instead of 200MB+ in Chromium wrappers.
-* **Native Windows Integration**: Windows Forms and Win32 interop for native System Tray, DWM Immersive Dark Mode title bars, and PE metadata.
+## 🚀 Key Advantages over Electron
+
+| Feature | WebToApp Studio Pro | Traditional Electron |
+|---|:---:|:---:|
+| **Output Executable Footprint** | **~14 MB** | 150 MB - 250 MB |
+| **Idle RAM Consumption** | **~45 - 65 MB** | 350 MB - 600 MB |
+| **Startup / Launch Time** | **< 400 ms** | 1.8 s - 3.5 s |
+| **Windows OS Theme Sync** | **Native DWM Integration** | Custom CSS hacks |
+| **CORS Protocol Restrictions** | **None** (`https://app.local`) | Requires security flags |
+| **Direct PE Resource Injection** | **Pure C# Built-in** | Requires external tools |
 
 ---
 
-## Virtual HTTPS Host (`https://app.local/*`)
-Local files packaged into desktop apps often suffer from CORS security blocks under the `file://` protocol (blocking Canvas pixel data, Web Audio, ES6 module imports, and WebAssembly).
+## 🌐 Virtual HTTPS Scheme (`https://app.local/*`)
 
-WebToApp Studio routes all local assets through a secure virtual host:
+Local static files packaged into desktop apps frequently fail under the `file://` protocol due to browser CORS origin blocks (affecting Canvas pixel data, Web Audio decoding, ES6 module imports, and WebAssembly).
+
+WebToApp Studio Pro binds all local assets to a native virtual HTTPS host:
 ```text
 https://app.local/index.html
-https://app.local/js/bundle.js
+https://app.local/assets/bundle.js
 https://app.local/assets/game.wasm
 ```
-* 100% CORS-free offline execution.
-* IndexedDB, LocalStorage, Canvas, and Web Audio work identically to a live HTTPS server.
+* **100% CORS-Free Execution**: All web standard APIs (Fetch, IndexedDB, LocalStorage, Web Workers, Web Audio) function with zero security violations.
+* **Persistent Sandboxed Profile**: User cookies, sessions, cache, and IndexedDB databases are stored persistently in `%LocalAppData%\<AppName>\` across app launches.
 
 ---
 
-## Windows Customization Options
-* **Window Dimensions & Presets**: Choose standard presets (FHD 1080p, 1280x800, Compact 1024x768) or custom dimensions with minimum width/height guards.
-* **Fullscreen & Kiosk Mode**: Launch applications in dedicated borderless kiosk mode for digital signage and arcade terminals.
-* **Single Instance Mutex**: Guarantees only one instance of your application runs at a time.
-* **System Tray Minimization**: Minimize the application to the Windows notification tray with a custom tray icon and context menu.
-* **Native Inno Setup Generator**: Automatically generates `setup_script.iss` to compile professional Windows setup installers with Inno Setup Compiler.
-* **Windows Authenticode Code Signing**: Direct integration with `signtool.exe` to sign exported binaries with local PFX files or EV hardware tokens via SHA-1 thumbprints, with RFC 3161 timestamping and in-place retry capabilities.
+## 🖥️ Window Customization & Presets (Tab 3)
+
+### 1. Sizing Presets & Sizing Modes
+* **FHD 1080p** (`1920 × 1080`)
+* **Standard Desktop** (`1280 × 800`)
+* **Compact Laptop** (`1024 × 768`)
+* **Custom Dimensions**: Enter any target Width and Height with minimum sizing guards.
+* **Start Maximized by Default**: Launches maximized on modern high-resolution displays while preserving clean 1340×880 restore bounds when unmaximized.
+* **Fixed vs Resizable**: Lock the window frame to exact dimensions (ideal for 2D games and fixed dashboards) or enable dynamic user resizing.
+
+### 2. Fullscreen & Kiosk Mode
+* Launches application in borderless exclusive fullscreen mode.
+* Hides OS window controls and taskbar boundaries.
+* Ideal for arcade cabinets, interactive retail kiosks, POS systems, and exhibition displays.
+
+### 3. System Tray Minimization
+* **Minimize to Tray**: Closing or minimizing the window sends the application to the Windows notification tray (next to the clock).
+* **Tray Context Menu**: Right-clicking the tray icon shows `Open`, `Check Updates`, and `Exit`.
+* **Single Click Restore**: Clicking the tray icon instantly brings the application to the foreground.
+
+### 4. Single Instance Mutex Guard
+* Prevents users from accidentally launching multiple copies of the application.
+* If a second instance is triggered (e.g., via desktop shortcut or deep-link), the existing window is automatically brought to the front and focused.
+
+### 5. Offline Detection & Auto-Reconnect Screen
+* When packaging a **Live Website URL**, network dropouts automatically trigger an animated glassmorphic retry screen.
+* Continuously polls for internet restoration and automatically reloads the target URL when connection returns.

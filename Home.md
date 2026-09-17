@@ -1,58 +1,73 @@
-# WebToApp Studio Pro Wiki
+# WebToApp Studio Pro Documentation & Technical Wiki
 
-Welcome to the official technical wiki for **WebToApp Studio Pro** — the universal web-to-native desktop and mobile application packaging engine.
+Welcome to the official developer documentation and technical wiki for **WebToApp Studio Pro** — the universal web-to-native desktop and mobile application packaging suite.
 
-Transform your **Live Websites**, **Single Page Applications (React, Vue, Svelte, Angular)**, and **Static HTML5 / Canvas Games** into production-ready software across Windows, Android, and Ubuntu Linux.
-
----
-
-## Table of Contents
-
-| Section | Description |
-|---|---|
-| [Quick Start Guide](Quick-Start-Guide) | Build your first standalone Windows `.exe` or Android APK in 30 seconds |
-| [Windows Executable Packaging](Windows-Executable-Packaging) | WebView2 architecture, CORS-free virtual hosting, icon injection, system tray, kiosk mode |
-| [Microsoft Store (MSIX)](Microsoft-Store-MSIX-Publishing) | $0 code signing, AppxManifest generation, 5 scaled Store visual assets, local sideloading, Partner Center |
-| [Android & Google Play Publishing](Android-Google-Play-Publishing) | Turnkey Gradle project, Android 14 (API 34), AssetLoader, keystores, and store submission |
-| [Ubuntu Linux Debian Packaging](Ubuntu-Linux-Debian-Packaging) | Pure C# Debian `.deb` builder, portable `.tar.gz`, WebKitGTK runner, ephemeral token server |
-| [Enterprise Security & Encryption](Enterprise-Security-Hardening) | AES-256 Web Asset Encryption, anti-remote debugging, domain whitelisting, password isolation |
-| [1-Click Auto-Updater Guide](1-Click-Auto-Updater-Guide) | Setting up remote `version.json`, SHA-256 integrity validation, seamless background updates |
-| [Troubleshooting & FAQ](Troubleshooting-and-FAQ) | Common build questions, WebView2 runtime distribution, Android signing troubleshooting |
-| [Legal Disclaimer & Acceptable Use](Legal-Disclaimer-and-Acceptable-Use) | Prohibited activities, acceptable conduct, zero-liability warranty disclaimer, and indemnification |
+Transform your **Live Websites**, **Modern SPAs (React, Vue, Vite, Next.js, Svelte, Angular)**, and **HTML5 / WebGL Games** into production-ready software across Windows 10/11, Google Play Android, and Ubuntu Linux.
 
 ---
 
-## Supported Target Platforms
+## 📚 Complete Documentation Index (22 Chapters)
 
-### 1. Windows Executables (`.exe`)
-* Powered by **Microsoft Edge WebView2** (Chromium evergreen runtime).
-* Ultra-compact standalone distribution (~14 MB vs 150MB+ Electron apps).
-* CORS-free virtual HTTPS host: `https://app.local/*`.
-* Multi-layer PE resource `.ico` injection (16x16 to 256x256).
-* Single-instance Mutex guard and System Tray minimization.
-
-### 2. Microsoft Store Packages (`.msix`)
-* **$0 Code Signing Expense**: Microsoft automatically re-signs packages with its trusted root certificate for free.
-* Generates standard Windows 10/11 `.msix` container using native Windows SDK tools (`makeappx.exe` & `signtool.exe`).
-* Auto-renders 5 required scaled Store and Start Menu assets (StoreLogo, Square150x150, Square44x44, Wide310x150, SplashScreen).
-* Built-in pure .NET 8 RSA 2048 test certificate generator and 1-click PowerShell sideload installer (`Install-TestCertificate.ps1`).
-
-### 3. Google Play Android (`.aab` / `.apk` / Gradle ZIP)
-* Turnkey **Android 14 (API 34)** Gradle project in Kotlin DSL.
-* Native `WebViewAssetLoader` serving assets via `https://appassets.androidplatform.net/`.
-* Android gestures: swipe pull-to-refresh (`SwipeRefreshLayout`), hardware acceleration, and orientation lock.
-* Production keystore generation (Release / Custom).
-* Ready to open directly in Android Studio or publish to the Google Play Console.
-
-### 4. Ubuntu Linux Debian (`.deb` / Portable `.tar.gz`)
-* Pure C# Unix `ar` and tarball archiver built on .NET 8 BCL.
-* Generates standard Debian `.deb` installers on Windows with **zero external dependencies** (no WSL, Docker, or Linux VMs needed).
-* Python 3 WebKitGTK runner with kiosk Chromium fallback.
-* Internal ephemeral localhost web server with dynamic per-session UUID tokens.
+### 🚀 Getting Started
+| Chapter | Topic | Description |
+|---|---|---|
+| **01** | [Quick Start Guide (3 Scenarios in 60s)](Quick-Start-Guide) | Step-by-step guides for Static Web Apps, Live SaaS URLs, and HTML5 Games |
+| **02** | [Architecture & System Requirements](Architecture-and-System-Requirements) | WebView2 runtime, ~14 MB footprint vs Electron, zero-dependency compiling |
 
 ---
 
-## Useful Links
-* [Latest Official Releases](https://github.com/djacidfx/webtoapp-releases/releases)
-* [Issue Tracker & Feature Requests](https://github.com/djacidfx/webtoapp-releases/issues)
-* [Support Wildcat Studio on Buy Me a Coffee](https://buymeacoffee.com/wildcatstudio)
+### 💻 Core Packaging & Frontend Workbenches
+| Chapter | Topic | Description |
+|---|---|---|
+| **03** | [Windows Executable Packaging](Windows-Executable-Packaging) | WebView2 engine, virtual HTTPS host, window presets, system tray, kiosk mode |
+| **04** | [Local Web Frameworks & Backend APIs](Local-Web-Frameworks-and-Backend-APIs) | Vite, React, Vue, Next.js static export, CORS resolution, remote REST/GraphQL APIs |
+| **05** | [HTML5 Games & Web Audio Engine](HTML5-Games-and-Web-Audio) | Phaser 3, PixiJS, Godot WASM, 60+ FPS hardware acceleration, unblocked offline audio |
+| **06** | [Icons & Visual Branding Engine](Icons-and-Visual-Branding) | Icon Studio, multi-layer ICO, Apple ICNS, Android mipmaps, PE resource injection |
+| **07** | [Splash Studio & Day / Night Theme](Splash-Studio-and-Day-Night-Theme) | Startup screens, Branded Logo vs Artwork Fitter, Day/Night engine, DWM title bar sync |
+
+---
+
+### 🗄️ Native OS Integrations & Offline Storage
+| Chapter | Topic | Description |
+|---|---|---|
+| **08** | [SQLite Database Bridge](SQLite-Database-Bridge) | Embedded SQLite 3, promise-based `window.desktopApp.db`, transactions, schema presets |
+| **09** | [Deep-Linking & Custom Protocols](Deep-Linking-and-Protocol-Registration) | Register `myapp://` URI schemes, OAuth 2.0 callbacks, single-instance forwarding |
+| **10** | [Inno Setup Installer Generation](Inno-Setup-Installer-Generation) | Auto-generated `.iss` scripts, setup wizards, desktop shortcuts, silent `/VERYSILENT` |
+
+---
+
+### 🏬 App Stores & Cross-Platform Targets
+| Chapter | Topic | Description |
+|---|---|---|
+| **11** | [Microsoft Store (MSIX) Publishing](Microsoft-Store-MSIX-Publishing) | $0 code signing, AppxManifest generator, scaled Store assets, 1-click sideloading |
+| **12** | [Android & Google Play Publishing](Android-Google-Play-Publishing) | Turnkey Android 14 (API 34) Gradle project, WebViewAssetLoader, keystore generator |
+| **13** | [Ubuntu Linux Debian Packaging](Ubuntu-Linux-Debian-Packaging) | Pure C# Debian `.deb` builder, portable `.tar.gz`, WebKitGTK runner, token security |
+| **14** | [Integrated PWA Studio](Integrated-PWA-Studio) | W3C Manifest, vanilla JS Service Worker (3 strategies), offline screen, safe-zone overlay |
+| **15** | [Multi-Platform Build Pipeline](Multi-Platform-Build-Pipeline) | Simultaneous multi-platform compilation across Windows, Linux, Android, and PWA |
+
+---
+
+### 🛡️ Security, Signing & Release Reliability
+| Chapter | Topic | Description |
+|---|---|---|
+| **16** | [Enterprise Security & Encryption](Enterprise-Security-Hardening) | AES-256 Vault Asset Encryption, devtools locking, domain whitelisting, origin isolation |
+| **17** | [Windows Authenticode Code Signing](Windows-Authenticode-Code-Signing) | PFX files, hardware EV tokens (SafeNet/YubiKey), RFC 3161 timestamps, SmartScreen |
+| **18** | [1-Click Auto-Updater Guide](1-Click-Auto-Updater-Guide) | Remote `version.json`, SHA-256 integrity verification, seamless background updates |
+| **19** | [Release Publication Protocol](Release-Publication-and-Verification-Protocol) | Pre-Publication Verification Gateway, atomic sync, VirusTotal 70+ engine scanning |
+
+---
+
+### 💡 Support, Troubleshooting & Legal
+| Chapter | Topic | Description |
+|---|---|---|
+| **20** | [Troubleshooting & FAQ](Troubleshooting-and-FAQ) | Comprehensive 15+ scenario guide, false positives, runtime troubleshooting |
+| **21** | [Legal Disclaimer & Acceptable Use](Legal-Disclaimer-and-Acceptable-Use) | Acceptable use policy, prohibited activities, zero-liability warranty disclaimer |
+
+---
+
+## 🌐 Official Ecosystem Resources
+* **Production Marketing Portal**: [https://wildcatstudio.us](https://wildcatstudio.us)
+* **Web Documentation Portal**: [https://wildcatstudio.us/docs/](https://wildcatstudio.us/docs/)
+* **Official GitHub Releases**: [https://github.com/djacidfx/webtoapp-releases/releases](https://github.com/djacidfx/webtoapp-releases/releases)
+* **Issue Tracker & Suggestions**: [https://github.com/djacidfx/webtoapp-releases/issues](https://github.com/djacidfx/webtoapp-releases/issues)
+* **Support the Developer**: [Buy Me a Coffee](https://buymeacoffee.com/wildcatstudio)
