@@ -6,7 +6,7 @@
 
 ## 📦 Why Use Inno Setup?
 
-While WebToApp Studio Pro produces standalone, zero-install portable `.exe` files, enterprise deployments and commercial software distributions frequently require a traditional Windows installation wizard:
+While WebToApp Studio Pro produces standalone, zero-install portable `.exe` files, enterprise deployments and donationware software distributions frequently require a traditional Windows installation wizard:
 
 * Professional Welcome, License Agreement, and Destination Directory screens.
 * Automatic Start Menu shortcuts and Desktop icon creation.

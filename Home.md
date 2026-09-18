@@ -6,7 +6,7 @@ Transform your **Live Websites**, **Modern SPAs (React, Vue, Vite, Next.js, Svel
 
 ---
 
-## 📚 Complete Documentation Index (22 Chapters)
+## 📚 Complete Documentation Index (24 Chapters)
 
 ### 🚀 Getting Started
 | Chapter | Topic | Description |
@@ -31,37 +31,39 @@ Transform your **Live Websites**, **Modern SPAs (React, Vue, Vite, Next.js, Svel
 | Chapter | Topic | Description |
 |---|---|---|
 | **08** | [SQLite Database Bridge](SQLite-Database-Bridge) | Embedded SQLite 3, promise-based `window.desktopApp.db`, transactions, schema presets |
-| **09** | [Deep-Linking & Custom Protocols](Deep-Linking-and-Protocol-Registration) | Register `myapp://` URI schemes, OAuth 2.0 callbacks, single-instance forwarding |
-| **10** | [Inno Setup Installer Generation](Inno-Setup-Installer-Generation) | Auto-generated `.iss` scripts, setup wizards, desktop shortcuts, silent `/VERYSILENT` |
+| **09** | [Native OS Notifications & Audio Alerts](Native-OS-Notifications-and-Audio-Alerts) | W3C Notification API interception, anti-flood rate limiter, audio alerts, cross-origin security |
+| **10** | [WordPress Companion Studio](WordPress-Companion-Studio) | Turnkey zero-dependency WP plugin, REST API version endpoint, smart banners, UI declutter |
+| **11** | [Deep-Linking & Custom Protocols](Deep-Linking-and-Protocol-Registration) | Register `myapp://` URI schemes, OAuth 2.0 callbacks, single-instance forwarding |
+| **12** | [Inno Setup Installer Generation](Inno-Setup-Installer-Generation) | Auto-generated `.iss` scripts, setup wizards, desktop shortcuts, silent `/VERYSILENT` |
 
 ---
 
 ### 🏬 App Stores & Cross-Platform Targets
 | Chapter | Topic | Description |
 |---|---|---|
-| **11** | [Microsoft Store (MSIX) Publishing](Microsoft-Store-MSIX-Publishing) | $0 code signing, AppxManifest generator, scaled Store assets, 1-click sideloading |
-| **12** | [Android & Google Play Publishing](Android-Google-Play-Publishing) | Turnkey Android 14 (API 34) Gradle project, WebViewAssetLoader, keystore generator |
-| **13** | [Ubuntu Linux Debian Packaging](Ubuntu-Linux-Debian-Packaging) | Pure C# Debian `.deb` builder, portable `.tar.gz`, WebKitGTK runner, token security |
-| **14** | [Integrated PWA Studio](Integrated-PWA-Studio) | W3C Manifest, vanilla JS Service Worker (3 strategies), offline screen, safe-zone overlay |
-| **15** | [Multi-Platform Build Pipeline](Multi-Platform-Build-Pipeline) | Simultaneous multi-platform compilation across Windows, Linux, Android, and PWA |
+| **13** | [Microsoft Store (MSIX) Publishing](Microsoft-Store-MSIX-Publishing) | $0 code signing, AppxManifest generator, scaled Store assets, 1-click sideloading |
+| **14** | [Android & Google Play Publishing](Android-Google-Play-Publishing) | Turnkey Android 14 (API 34) Gradle project, WebViewAssetLoader, keystore generator |
+| **15** | [Ubuntu Linux Debian Packaging](Ubuntu-Linux-Debian-Packaging) | Pure C# Debian `.deb` builder, portable `.tar.gz`, WebKitGTK runner, token security |
+| **16** | [Integrated PWA Studio](Integrated-PWA-Studio) | W3C Manifest, vanilla JS Service Worker (3 strategies), offline screen, safe-zone overlay |
+| **17** | [Multi-Platform Build Pipeline](Multi-Platform-Build-Pipeline) | Simultaneous multi-platform compilation across Windows, Linux, Android, and PWA |
 
 ---
 
 ### 🛡️ Security, Signing & Release Reliability
 | Chapter | Topic | Description |
 |---|---|---|
-| **16** | [Enterprise Security & Encryption](Enterprise-Security-Hardening) | AES-256 Vault Asset Encryption, devtools locking, domain whitelisting, origin isolation |
-| **17** | [Windows Authenticode Code Signing](Windows-Authenticode-Code-Signing) | PFX files, hardware EV tokens (SafeNet/YubiKey), RFC 3161 timestamps, SmartScreen |
-| **18** | [1-Click Auto-Updater Guide](1-Click-Auto-Updater-Guide) | Remote `version.json`, SHA-256 integrity verification, seamless background updates |
-| **19** | [Release Publication Protocol](Release-Publication-and-Verification-Protocol) | Pre-Publication Verification Gateway, atomic sync, VirusTotal 70+ engine scanning |
+| **18** | [Enterprise Security & Encryption](Enterprise-Security-Hardening) | AES-256 Vault Asset Encryption, devtools locking, domain whitelisting, origin isolation |
+| **19** | [Windows Authenticode Code Signing](Windows-Authenticode-Code-Signing) | PFX files, hardware EV tokens (SafeNet/YubiKey), RFC 3161 timestamps, SmartScreen |
+| **20** | [1-Click Auto-Updater Guide](1-Click-Auto-Updater-Guide) | Remote `version.json`, SHA-256 integrity verification, seamless background updates |
+| **21** | [Release Publication Protocol](Release-Publication-and-Verification-Protocol) | Pre-Publication Verification Gateway, atomic sync, VirusTotal 70+ engine scanning |
 
 ---
 
 ### 💡 Support, Troubleshooting & Legal
 | Chapter | Topic | Description |
 |---|---|---|
-| **20** | [Troubleshooting & FAQ](Troubleshooting-and-FAQ) | Comprehensive 15+ scenario guide, false positives, runtime troubleshooting |
-| **21** | [Legal Disclaimer & Acceptable Use](Legal-Disclaimer-and-Acceptable-Use) | Acceptable use policy, prohibited activities, zero-liability warranty disclaimer |
+| **22** | [Troubleshooting & FAQ](Troubleshooting-and-FAQ) | Comprehensive 15+ scenario guide, false positives, runtime troubleshooting |
+| **23** | [Legal Disclaimer & Acceptable Use](Legal-Disclaimer-and-Acceptable-Use) | Acceptable use policy, prohibited activities, zero-liability warranty disclaimer |
 
 ---
 

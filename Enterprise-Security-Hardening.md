@@ -1,6 +1,6 @@
 # Enterprise Security Hardening Suite
 
-WebToApp Studio Pro incorporates multi-layered security protections designed for both commercial software authors and buyer deliverables.
+WebToApp Studio Pro incorporates multi-layered security protections designed for both donationware software authors and buyer deliverables.
 
 ---
 

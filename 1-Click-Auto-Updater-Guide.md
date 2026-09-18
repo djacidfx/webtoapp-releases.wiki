@@ -12,7 +12,7 @@ Host a simple `version.json` file accessible via HTTPS:
   "releaseDate": "2026-09-15",
   "mandatory": false,
   "changelog": [
-    "Commercial UI Binary Sealing",
+    "Donationware UI Binary Sealing",
     "In-memory virtual resource streaming",
     "Added direct issue and feature request reporting"
   ],

@@ -15,25 +15,27 @@
 
 ### **Native Integrations**
 * [08. SQLite Database Bridge](SQLite-Database-Bridge)
-* [09. Deep-Linking (myapp://)](Deep-Linking-and-Protocol-Registration)
-* [10. Inno Setup Wizards (.iss)](Inno-Setup-Installer-Generation)
+* [09. Native OS Notifications](Native-OS-Notifications-and-Audio-Alerts)
+* [10. WordPress Companion](WordPress-Companion-Studio)
+* [11. Deep-Linking (myapp://)](Deep-Linking-and-Protocol-Registration)
+* [12. Inno Setup Wizards (.iss)](Inno-Setup-Installer-Generation)
 
 ### **Stores & Multi-Platform**
-* [11. Microsoft Store (MSIX)](Microsoft-Store-MSIX-Publishing)
-* [12. Android & Google Play](Android-Google-Play-Publishing)
-* [13. Ubuntu Linux Debian (.deb)](Ubuntu-Linux-Debian-Packaging)
-* [14. Integrated PWA Studio](Integrated-PWA-Studio)
-* [15. Multi-Platform Build](Multi-Platform-Build-Pipeline)
+* [13. Microsoft Store (MSIX)](Microsoft-Store-MSIX-Publishing)
+* [14. Android & Google Play](Android-Google-Play-Publishing)
+* [15. Ubuntu Linux Debian (.deb)](Ubuntu-Linux-Debian-Packaging)
+* [16. Integrated PWA Studio](Integrated-PWA-Studio)
+* [17. Multi-Platform Build](Multi-Platform-Build-Pipeline)
 
 ### **Security & Protocols**
-* [16. Enterprise Security](Enterprise-Security-Hardening)
-* [17. Authenticode Code Signing](Windows-Authenticode-Code-Signing)
-* [18. 1-Click Auto-Updater](1-Click-Auto-Updater-Guide)
-* [19. Release Protocol & Gateway](Release-Publication-and-Verification-Protocol)
+* [18. Enterprise Security](Enterprise-Security-Hardening)
+* [19. Authenticode Code Signing](Windows-Authenticode-Code-Signing)
+* [20. 1-Click Auto-Updater](1-Click-Auto-Updater-Guide)
+* [21. Release Protocol & Gateway](Release-Publication-and-Verification-Protocol)
 
 ### **Support & Legal**
-* [20. Troubleshooting & FAQ](Troubleshooting-and-FAQ)
-* [21. Legal Disclaimer & Policy](Legal-Disclaimer-and-Acceptable-Use)
+* [22. Troubleshooting & FAQ](Troubleshooting-and-FAQ)
+* [23. Legal Disclaimer & Policy](Legal-Disclaimer-and-Acceptable-Use)
 
 ---
 
